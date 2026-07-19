@@ -1,0 +1,20 @@
+{{- $src := or (.Get "src") (.Get 0) -}}
+{{- if not $src -}}
+  {{- errorf "pdf shortcode: provide src, e.g. {{< pdf src=\"/pdfs/file.pdf\" >}}" -}}
+{{- end -}}
+{{- $height := .Get "height" | default "480" -}}
+{{- $title := .Get "title" | default "Embedded PDF" -}}
+{{- $rel := $src | relURL -}}
+<div class="pdf-embed" style="width:100%;max-width:100%;margin:0.75em 0;">
+  <iframe
+    src="{{ $rel }}#toolbar=1"
+    title="{{ $title }}"
+    width="100%"
+    height="{{ $height }}"
+    style="border:1px solid rgba(127,127,127,0.35);border-radius:6px;max-width:100%;"
+    loading="lazy"
+  ></iframe>
+  <p style="margin:0.4em 0 0;font-size:0.9em;">
+    <a href="{{ $rel }}">Open or download PDF</a>
+  </p>
+</div>

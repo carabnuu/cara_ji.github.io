@@ -4,6 +4,8 @@
    object-fit, so a non-square source image gets stretched. `cover` scales
    the image to fill the box and crops the overflow instead of distorting. */
 .sidebar__introduction-profileimage {
+  width: 177px;
+  height: 177px;
   object-fit: cover;
   object-position: center;
 }

@@ -1,9 +1,0 @@
-/* Project CSS overrides (loaded via params.customCss in config.toml). */
-
-/* The Anatole theme sizes the avatar to a fixed 127x127 square with no
-   object-fit, so a non-square source image gets stretched. `cover` scales
-   the image to fill the box and crops the overflow instead of distorting. */
-.sidebar__introduction-profileimage {
-  object-fit: cover;
-  object-position: center;
-}

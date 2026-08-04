@@ -9,59 +9,60 @@ title: "Home - Cara Ji"
 -->
 
 ## About Me
-Hello! My name is Cara Ji. I'm a student/researcher at the [University of Waterloo](https://uwaterloo.ca/).
-<!-- TODO(Cara): write your bio here — program/lab, advisor, background, and links, e.g.:
-"I'm a PhD student in the ... group, advised by [Advisor](https://...). Previously I ..." -->
+Hello! My name is Cara Ji. I'm a thesis-based student/researcher at the [University of Waterloo](https://uwaterloo.ca/) supervised by [Jian Zhao](https://www.wvisdomlab.com//).
 
-## Interests
-<!-- TODO(Cara): replace with your own summary. Placeholder below reflects your published work. -->
-My research centers on **machine learning**, with a focus on **neural architecture search (NAS)** and
-**graph neural networks**. I'm especially interested in:
-- **Efficient and robust NAS**: making architecture search more stable and less costly.
-- **LLM-guided search**: using large language models to steer architecture discovery.
-- **Human-centered ML for learning**: applying AI to educational and interactive settings.
+My current research focuses on **Human-centered AI**, particularly:
+- Speech-to-speech Audio Modeling
+- Human umbigous intents understanding and information retrieval
+
+Before I joined Uwaterloo, I did research in **Automated Machine Learning and Neural Architecture Search**.
 
 ## News
 <!-- TODO(Cara): add or remove items. Convert relative dates to absolute. -->
-- [2025]: Paper accepted at ICML 2025 (RZ-NAS).
-- [2025]: Paper accepted at ACM DIS 2025 (ClassComet).
-- [2023]: Paper accepted at NeurIPS 2023.
+- [May. 2026]: Started my Deep Learning Research internship at Block.
+- [May. 2025]: Awarded 2025-2026 Canada Vector Institute AI Scholarship (17500 CAD).
+- [Apr. 2025]: Paper accepted at ICML 2025 (RZ-NAS).
+- [Mar. 2025]: Paper accepted at DIS 2025 (ClassComet).
+
+
 
 ## Selected Papers
-*For up-to-date papers, please refer to my [Google Scholar](https://scholar.google.com/citations?user=H5s-axgAAAAJ&hl=en).*
-<!-- TODO(Cara): add a one-line description, and paper/code/project-page links, for each. -->
-<div style="display: flex; flex-direction: column; align-items: stretch;">
 
-<div style="width: 100%; max-width: 980px; margin: 0 0 1.5em; padding: 0.2em 0; text-align: left; break-inside: avoid;">
-  <strong style="font-size:1.2em;">RZ-NAS: Enhancing LLM-guided Neural Architecture Search via Reflective Zero-cost Strategy</strong><br>
-  <em><b>Z. Ji</b>, G. Zhu, C. Yuan, Y. Huang</em><br>
-  An LLM-guided neural architecture search method using a reflective zero-cost strategy.<br>
-  <strong>International Conference on Machine Learning (ICML), 2025.</strong><br>
-  <b>Links:</b> <a href="https://scholar.google.com/citations?user=H5s-axgAAAAJ&hl=en">Google Scholar</a>
-</div>
-
-<div style="width: 100%; max-width: 980px; margin: 0 0 1.5em; padding: 0.2em 0; text-align: left; break-inside: avoid;">
-  <strong style="font-size:1.2em;">ClassComet: Exploring and Designing AI-generated Danmaku in Educational Videos to Enhance Online Learning</strong><br>
-  <em><b>Z. Ji</b>, P. An, J. Zhao</em><br>
-  Explores and designs AI-generated danmaku (on-screen comments) in educational videos to enhance online learning.<br>
-  <strong>ACM Designing Interactive Systems Conference (DIS), 2025.</strong><br>
-  <b>Links:</b> <a href="https://scholar.google.com/citations?user=H5s-axgAAAAJ&hl=en">Google Scholar</a>
-</div>
-
-<div style="width: 100%; max-width: 980px; margin: 0 0 1.5em; padding: 0.2em 0; text-align: left; break-inside: avoid;">
-  <strong style="font-size:1.2em;">SA-GNAS: Seed Architecture Expansion for Efficient Large-scale Graph Neural Architecture Search</strong><br>
-  <em>G. Zhu, <b>Z. Ji</b>, J. Chen, L. Wang, C. Yuan, Y. Huang</em><br>
-  A seed-architecture-expansion approach for efficient large-scale graph neural architecture search.<br>
-  <strong>arXiv preprint, 2024.</strong><br>
-  <b>Links:</b> <a href="https://arxiv.org/abs/2412.02196">paper</a> &bull; <a href="https://scholar.google.com/citations?user=H5s-axgAAAAJ&hl=en">Google Scholar</a>
-</div>
-
-<div style="width: 100%; max-width: 980px; margin: 0 0 1.5em; padding: 0.2em 0; text-align: left; break-inside: avoid;">
-  <strong style="font-size:1.2em;">Operation-level Early Stopping for Robustifying Differentiable NAS</strong><br>
-  <em>S. Jiang, <b>Z. Ji</b>, G. Zhu, C. Yuan, Y. Huang</em><br>
-  An operation-level early-stopping method for robustifying differentiable neural architecture search.<br>
-  <strong>Advances in Neural Information Processing Systems (NeurIPS), 2023.</strong><br>
-  <b>Links:</b> <a href="https://scholar.google.com/citations?user=H5s-axgAAAAJ&hl=en">Google Scholar</a>
-</div>
-
-</div>
+<ol class="selected-works">
+  <li class="selected-work">
+    <div class="selected-work__badge">ICML 2025</div>
+    <div class="selected-work__body">
+      <strong class="selected-work__title">RZ-NAS: Enhancing LLM-guided Neural Architecture Search via Reflective Zero-cost Strategy</strong>
+      <div class="selected-work__authors"><b>Cara Ji</b>, Guanghui Zhu, Chunfeng Yuan, Yihua Huang</div>
+      <div class="selected-work__venue">International Conference on Machine Learning, 2025</div>
+      <div class="selected-work__links"><a href="https://proceedings.mlr.press/v267/ji25a.html">Paper</a><a href="https://github.com/PasaLab/RZ-NAS">Code</a></div>
+    </div>
+  </li>
+  <li class="selected-work">
+    <div class="selected-work__badge">DIS 2025</div>
+    <div class="selected-work__body">
+      <strong class="selected-work__title">ClassComet: Exploring and Designing AI-generated Danmaku in Educational Videos to Enhance Online Learning</strong>
+      <div class="selected-work__authors"><b>Cara Ji</b>, Pnegchen An, Jian Zhao</div>
+      <div class="selected-work__venue">ACM Designing Interactive Systems Conference, 2025</div>
+      <div class="selected-work__links"><a href="https://arxiv.org/abs/2504.18189">arXiv</a></div>
+    </div>
+  </li>
+  <!-- <li class="selected-work">
+    <div class="selected-work__badge">arXiv 2024</div>
+    <div class="selected-work__body">
+      <strong class="selected-work__title">SA-GNAS: Seed Architecture Expansion for Efficient Large-scale Graph Neural Architecture Search</strong>
+      <div class="selected-work__authors">Guanghui Zhu, <b>Cara Ji</b>, J. Chen, L. Wang, C. Yuan, Y. Huang</div>
+      <div class="selected-work__venue">arXiv preprint, 2024</div>
+      <div class="selected-work__links"><a href="https://arxiv.org/abs/2412.02196">arXiv</a><a href="https://github.com/PasaLab/SAGNAS">Code</a></div>
+    </div>
+  </li> -->
+  <li class="selected-work">
+    <div class="selected-work__badge">NeurIPS 2023</div>
+    <div class="selected-work__body">
+      <strong class="selected-work__title">Operation-level Early Stopping for Robustifying Differentiable NAS</strong>
+      <div class="selected-work__authors">Shen Jiang*, <b>Cara Ji*</b>, Guanghui Zhu, Chunfeng Yuan, Yihua Huang</div>
+      <div class="selected-work__venue">Advances in Neural Information Processing Systems, 2023</div>
+      <div class="selected-work__links"><a href="https://proceedings.neurips.cc/paper_files/paper/2023/hash/e0bc6dbcbcc957b2aeadb20c39ba7f05-Abstract-Conference.html">Paper</a><a href="https://github.com/PasaLab/oles">Code</a></div>
+    </div>
+  </li>
+</ol>

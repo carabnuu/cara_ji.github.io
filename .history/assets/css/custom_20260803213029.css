@@ -1,0 +1,96 @@
+/* Project CSS overrides (loaded via params.customCss in config.toml). */
+
+/* The Anatole theme sizes the avatar to a fixed 127x127 square with no
+   object-fit, so a non-square source image gets stretched. `cover` scales
+   the image to fill the box and crops the overflow instead of distorting. */
+.sidebar__introduction-profileimage {
+  object-fit: cover;
+  object-position: center;
+}
+
+.theme--light .post__content a {
+  color: black;
+  font-size: large;
+  font-weight: bold;
+}
+
+.theme--light text {
+  color: rgb(179, 179, 179);
+  font-style: oblique;
+}
+
+.selected-works {
+  margin: 1.25rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.selected-work {
+  display: grid;
+  grid-template-columns: 10.4rem minmax(0, 1fr);
+  gap: 3rem;
+  margin-bottom: 2rem;
+  break-inside: avoid;
+}
+
+.selected-work__badge {
+  align-self: start;
+  padding: .6rem .5rem;
+  border-radius: 3px;
+  background: #b509ac;
+  color: #fff;
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1.25;
+  text-align: center;
+}
+
+.selected-work__title {
+  display: block;
+  margin-bottom: .38rem;
+  font-size: 1.08rem;
+  line-height: 1.35;
+}
+
+.selected-work__authors,
+.selected-work__venue {
+  margin-bottom: .25rem;
+  line-height: 1.5;
+}
+
+.selected-work__venue {
+  font-style: italic;
+}
+
+.selected-work__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem;
+  margin-top: .45rem;
+}
+
+.selected-work__links a {
+  padding: .18rem .48rem;
+  border: 1px solid #777;
+  border-radius: 3px;
+  color: inherit;
+  font-size: .78rem;
+  line-height: 1.2;
+  text-decoration: none;
+}
+
+.selected-work__links a:hover {
+  border-color: #b509ac;
+  color: #b509ac;
+}
+
+@media (max-width: 600px) {
+  .selected-work {
+    grid-template-columns: 1fr;
+    gap: .6rem;
+  }
+
+  .selected-work__badge {
+    width: max-content;
+  }
+}
